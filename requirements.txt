@@ -2,7 +2,7 @@
 # https://github.com/Damnever/pigar
 
 # wheatley.py: 13
-ChatterBot == 0.8.4
+ChatterBot == 1.2.14
 
 # client.py: 1,5
 # wheatley.py: 6,10
